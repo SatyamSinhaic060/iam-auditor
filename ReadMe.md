@@ -113,9 +113,9 @@ python3 graph.py arn:aws:iam::123456789012:role/YourRoleName
 
 > Put your three redacted images in an `assets/` folder (or upload them directly in the GitHub README editor) and update the filenames below.
 
-![Batch Scan Discovery and First Role Audit](assets/screenshot-1.png)
-![Approval, Export, and Second Role Audit](assets/screenshot-2.png)
-![Terraform HCL Export and Batch Leaderboard](assets/screenshot-3.png)
+<img width="1910" height="951" alt="Screenshot 2026-12-18 111916" src="https://github.com/user-attachments/assets/be7afac6-f6df-4d67-b484-6980c5bce20e" />
+<img width="1917" height="967" alt="Screenshot 2026-12-18 111954" src="https://github.com/user-attachments/assets/0e629a4e-3d6d-4269-94df-b746c306ae18" />
+<img width="1912" height="516" alt="Screenshot 2026-12-18 112046" src="https://github.com/user-attachments/assets/874a2cc8-b6fb-47c0-bf1c-089439e91067" />
 
 ---
 
