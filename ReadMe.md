@@ -117,6 +117,10 @@ python3 graph.py arn:aws:iam::123456789012:role/YourRoleName
 <img width="1917" height="967" alt="Screenshot 2026-12-18 111954" src="https://github.com/user-attachments/assets/0e629a4e-3d6d-4269-94df-b746c306ae18" />
 <img width="1912" height="516" alt="Screenshot 2026-12-18 112046" src="https://github.com/user-attachments/assets/874a2cc8-b6fb-47c0-bf1c-089439e91067" />
 
+<img width="1917" height="953" alt="Screenshot 2026-12-24 113920" src="https://github.com/user-attachments/assets/e8afd8ca-34df-4fda-820e-b3ebb0082761" />
+<img width="1913" height="562" alt="Screenshot 2026-12-24 113959" src="https://github.com/user-attachments/assets/2410197d-b94b-41e7-a696-cc87863f9bb4" />
+<img width="1916" height="780" alt="Screenshot 2026-12-24 114017" src="https://github.com/user-attachments/assets/2ae7afe6-c4f5-45ba-8051-aa1f0dd8a83d" />
+
 ---
 
 ## 🔒 Security Note
